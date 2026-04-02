@@ -1,0 +1,23 @@
+# Ricoh SP 200 series — USB device permissions for scanner and SOM
+# VID 0x05CA = Ricoh / Primax
+
+ACTION!="add", GOTO="ricoh_sp200_end"
+ENV{DEVTYPE}=="usb_device", GOTO="ricoh_sp200_begin"
+GOTO="ricoh_sp200_end"
+
+LABEL="ricoh_sp200_begin"
+
+# SP 220SNw / SP 221SNw scanner
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="0457", MODE="0666", GROUP="lp"
+# SP 220SFNw / SP 221SFNw scanner
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="0437", MODE="0666", GROUP="lp"
+# SP 277SNwX scanner
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="0442", MODE="0666", GROUP="lp"
+# SOM — SP 220Nw / SP 221Nw
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="0459", MODE="0666", GROUP="lp"
+# SOM — SP 220SFNw / SP 221SFNw
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="045a", MODE="0666", GROUP="lp"
+# SOM — SP 277NwX
+ATTR{idVendor}=="05ca", ATTR{idProduct}=="0458", MODE="0666", GROUP="lp"
+
+LABEL="ricoh_sp200_end"

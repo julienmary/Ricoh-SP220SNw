@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Smart Organizing Monitor for SP 200 Series
+Comment=Ricoh SP 200 series printer/scanner utility
+Exec=/opt/ricoh-sp200series/som/sdc
+Icon=ricoh-sp200series
+Type=Application
+Categories=System;HardwareSettings;
+X-KDE-StartupNotify=false

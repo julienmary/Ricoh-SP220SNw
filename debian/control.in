@@ -1,0 +1,18 @@
+Package: @@PACKAGE@@
+Version: @@VERSION@@
+Section: non-free/utils
+Priority: optional
+Architecture: @@ARCH@@
+Depends: libcups2t64 | libcups2, libcupsimage2t64 | libcupsimage2, libsane1 | libsane, libusb-0.1-4, libusb-1.0-0
+Suggests: sane-utils, cups
+Maintainer: Julien Mary <julien@quackkiller.com>
+Description: Ricoh SP 200 series - Linux print, scan and monitor drivers
+ Consolidated driver package for Ricoh SP 200 series printers
+ (SP 220Nw, SP 220SNw, SP 220SFNw, SP 221, SP 221Nw, SP 221S,
+ SP 221SF, SP 221SFNw, SP 221SNw, SP 277NwX, SP 277SFNwX, SP 277SNwX).
+ .
+ Includes:
+  - CUPS raster filter and PPD files for printing
+  - SANE backend for scanning (USB and network)
+  - Smart Organizing Monitor (with bundled Qt4 libraries)
+  - udev rules for USB device permissions
